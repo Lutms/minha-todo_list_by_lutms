@@ -1,0 +1,56 @@
+.formulario {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.formulario input {
+    flex: 1;
+    padding: 14px 16px;
+    border: 1px solid transparent;
+    border-radius: 18px;
+    outline: none;
+    font-size: 1rem;
+    background: rgba(255, 255, 255, 0.08);
+    color: #f8fafc;
+    transition: 0.2s ease;
+}
+
+.formulario input::placeholder {
+    color: #94a3b8;
+}
+
+.formulario input:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.18);
+}
+
+.formulario button {
+    border: none;
+    padding: 14px 18px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.formulario button:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.05);
+}
+
+.formulario button:active {
+    transform: scale(0.98);
+}
+
+@media (max-width: 640px) {
+    .formulario {
+        flex-direction: column;
+    }
+
+    .formulario button {
+        width: 100%;
+    }
+}
